@@ -23,10 +23,10 @@ before running the JAutodoc task.
 
 The JAutodoc task has the following options. Defaults are always taken from the current Workspace or Project specific settings.
 
-<table border="1" cellpadding="2" cellspacing="0" width="600">
+<table border="1" cellpadding="2" cellspacing="0" width="650">
     <tr>
         <td width="100" valign="top"><b>Attribute</b></td>
-        <td width="330" valign="top"><b>Description</b></td>
+        <td width="380" valign="top"><b>Description</b></td>
         <td width="170" align="center" valign="top"><b>Required</b></td>
     </tr>
     <tr>
