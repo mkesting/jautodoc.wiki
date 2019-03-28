@@ -37,7 +37,7 @@ JAutodoc has the following features:
     ![](images/todo.gif)
     *   **Create comment from element name**
     <br>
-    With this option checked JAutodoc will generate comments from element name as shown below. [Templates](https://github.com/mkesting/jautodoc/wiki/Templates) can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut [Replacements](#replacements) can be defined.
+    With this option checked JAutodoc will generate comments from element name as shown below. Templates can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut Replacements can be defined.
 
     Fields:
 
@@ -87,7 +87,7 @@ Configuration of Javadoc tag order.
     <br><br>
     You can specify a file header that will be added to your source, if no header exists. Optionally, existing headers can be replaced. With option **Multi comment header** checked, multiple comments at the beginning of the source can be replaced.
 
-    Inside header text the Velocity Template Language ([VTL](http://velocity.apache.org/engine/1.5/vtl-reference-guide.html)) and pre-defined [Variables](help_templates.md) can be used.
+    Inside header text the Velocity Template Language ([VTL](http://velocity.apache.org/engine/1.5/vtl-reference-guide.html)) and pre-defined [Variables](https://github.com/mkesting/jautodoc/wiki/Templates#variables-and-properties) can be used.
 
     ![](images/edit_header.gif)
 
@@ -100,7 +100,7 @@ Configuration of Javadoc tag order.
 
     ![](images/add_pkgdoc.gif)
 
-    Like for headers the Velocity Template Language ([VTL](http://velocity.apache.org/engine/1.5/vtl-reference-guide.html)) and pre-defined [Variables](help_templates.md) can be used inside the template.
+    Like for headers the Velocity Template Language ([VTL](http://velocity.apache.org/engine/1.5/vtl-reference-guide.html)) and pre-defined [Variables](https://github.com/mkesting/jautodoc/wiki/Templates#variables-and-properties) can be used inside the template.
 
 *   **Use package-info.java**
     Use `package-info.java` instead of `package.html`
