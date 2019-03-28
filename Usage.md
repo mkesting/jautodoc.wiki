@@ -1,4 +1,3 @@
-
 *   For source files opened in **Editor** Javadoc can be added for all or only for selected members. In this case the modified source file will not be saved automatically to disk.
 
     If the cursor is inside the declaration of an field or method, only this element will be documented. To create a type comment point to the name of the type. Otherwise all members of the current source file will be documented.
