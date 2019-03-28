@@ -37,7 +37,7 @@ JAutodoc has the following features:
     ![](images/todo.gif)
     *   **Create comment from element name**
     <br>
-    With this option checked JAutodoc will generate comments from element name as shown below. [Templates](help_templates.md) can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut [Replacements](#replacements) can be defined.
+    With this option checked JAutodoc will generate comments from element name as shown below. [Templates](https://github.com/mkesting/jautodoc/wiki/Templates) can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut [Replacements](#replacements) can be defined.
 
     Fields:
 
