@@ -35,9 +35,9 @@ JAutodoc has the following features:
     Add ToDo flag in order to find all sources with auto-generated Javadoc. This is done once only for a source file.
 
     ![](images/todo.gif)
-    *   **Create comment from element name**
+*   **Create comment from element name**
     <br>
-    With this option checked JAutodoc will generate comments from element name as shown below. Templates can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut Replacements can be defined.
+    With this option checked JAutodoc will generate comments from element name as shown below. [Templates](https://github.com/mkesting/jautodoc/wiki/Templates) can be used, to define how this comments will be created. Additionally for fields, methods and parameters shortcut [Replacements](#replacements) can be defined.
 
     Fields:
 
@@ -109,7 +109,7 @@ Configuration of Javadoc tag order.
 
 When creating comments from element name, shortcuts inside of fields, methods and parameters can be replaced by another text. For example "set" will be replaced by "Sets the" or "db" can be expanded to "Database".
 
-These replacements can be added, deleted or changed via the [preferences](#features). The scope of an replacement can be "Field", "Method" or "Both". Use "Field" for fields and parameters. Optionally only the prefix (Prefix) or every occurrence (All) of the shortcut can be replaced.
+These replacements can be added, deleted or changed via the [preferences](https://github.com/mkesting/jautodoc/wiki/Features). The scope of an replacement can be "Field", "Method" or "Both". Use "Field" for fields and parameters. Optionally only the prefix (Prefix) or every occurrence (All) of the shortcut can be replaced.
 
 **Note:** Shortcuts are case insensitive. They are detected by changes between upper and lower case letters inside the element name (e.g. setDbName).
 
