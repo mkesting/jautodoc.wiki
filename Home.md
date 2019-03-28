@@ -1,8 +1,10 @@
-Welcome to the jautodoc wiki!
+JAutodoc - Eclipse Plugin
+=========================
 
-Features
---------
+JAutodoc is an [Eclipse](http://www.eclipse.org) Plugin for automatically adding Javadoc and file headers to your source code. It optionally generates initial comments from element name by using [Velocity](http://velocity.apache.org) [templates](https://github.com/mkesting/jautodoc/wiki/Templates) for Javadoc and file headers.
 
-JAutodoc has the following features:
+* [Features](https://github.com/mkesting/jautodoc/wiki/Features)
+* [Usage](https://github.com/mkesting/jautodoc/wiki/Usage)
+* [Templates](https://github.com/mkesting/jautodoc/wiki/Templates)
+* [Ant Task](https://github.com/mkesting/jautodoc/wiki/Ant-Task)
 
-![](images/preferences.gif)
