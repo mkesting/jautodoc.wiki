@@ -1,3 +1,6 @@
+*   **2019-05-30 Version 1.14.2**<br><br>
+    * Bugfix for Ant Task
+    * Bugfix for interface methods<br><br>
 *   **2019-03-25 Version 1.14.1**<br><br>
     *   Bugfix for missing JAXB in Java >= 11<br><br>
 *   **2016-06-19 Version 1.14.0**<br><br>
