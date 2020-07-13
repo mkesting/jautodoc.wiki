@@ -2,8 +2,8 @@ Use the [Eclipse Marketplace Client](https://marketplace.eclipse.org/content/jau
 
 [![](images/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=246 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
-Alternatively download JAutodoc [here](https://sourceforge.net/projects/jautodoc/) and unzip the file to the Eclipse directory or use the Update Site
+Alternatively download JAutodoc [here](https://dl.bintray.com/mkesting/jautodoc/update/downloads/) or use the Update Site
 
-http://jautodoc.sourceforge.net/update/
+https://dl.bintray.com/mkesting/jautodoc/update/latest/
 
 ![](images/update_site.gif)
