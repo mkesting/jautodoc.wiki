@@ -1,3 +1,6 @@
+*   **2023-12-29 Version 1.16.0**<br><br>
+    * Support for records
+    * Ignore Lombok generated code<br><br>
 *   **2020-07-12 Version 1.15.0**<br><br>
     * Clean Up and Save Action for Javadoc
     * Use field comments on constructor parameters<br><br>
