@@ -1,5 +1,5 @@
 *   **2025-01-05 Version 1.17.0**<br><br>
-    * Support for Markdown<br><br>
+    * Support for Markdown (Java 23 required)<br><br>
 *   **2023-12-29 Version 1.16.0**<br><br>
     * Support for records
     * Ignore Lombok generated code<br><br>

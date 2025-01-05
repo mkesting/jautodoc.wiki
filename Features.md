@@ -28,7 +28,7 @@ JAutodoc has the following features:
     <br><br>
     Decide for which kind of members you like to create Javadoc.
 
-#### Markdown
+#### Markdown (Java 23 required)
 
 *   **Use Markdown**
     <br><br>
