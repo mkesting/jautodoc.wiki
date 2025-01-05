@@ -28,6 +28,16 @@ JAutodoc has the following features:
     <br><br>
     Decide for which kind of members you like to create Javadoc.
 
+#### Markdown
+
+*   **Use Markdown**
+    <br><br>
+    Use Markdown for new comments.
+    <br><br>
+*   **Change existing comments**
+    <br><br>
+    Existing Javadoc will be switched to Markdown comment style and vice versa, depending on the previous option.
+
 #### Options
 
 *   **Add ToDo for auto-generated Javadoc**
