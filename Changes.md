@@ -1,3 +1,5 @@
+*   **2025-05-25 Version 1.17.1**<br><br>
+    * Fix for Markdown and project specific compiler settings<br><br>
 *   **2025-01-05 Version 1.17.0**<br><br>
     * Support for Markdown (Java 23 required)<br><br>
 *   **2023-12-29 Version 1.16.0**<br><br>
